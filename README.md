@@ -1,0 +1,1 @@
+# Hybrid-Enterprise-Data-Intelligence-with-Lightweight-On-Premise-LLMs-Integrating-RAG-and-NL2SQL
