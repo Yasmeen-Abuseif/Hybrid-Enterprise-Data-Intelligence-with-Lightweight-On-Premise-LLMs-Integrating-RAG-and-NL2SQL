@@ -1,0 +1,13 @@
+region,product,revenue,units,quarter
+North,Widget,12000,300,Q1
+North,Gadget,8000,160,Q1
+South,Widget,15000,375,Q1
+South,Gadget,6000,120,Q1
+East,Widget,9000,225,Q1
+East,Gadget,11000,220,Q1
+North,Widget,13500,340,Q2
+North,Gadget,9500,190,Q2
+South,Widget,16000,400,Q2
+South,Gadget,7000,140,Q2
+East,Widget,9500,235,Q2
+East,Gadget,12500,250,Q2

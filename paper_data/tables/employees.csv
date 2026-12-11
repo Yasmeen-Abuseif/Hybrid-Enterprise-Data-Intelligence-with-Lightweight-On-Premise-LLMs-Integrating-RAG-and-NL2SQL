@@ -1,0 +1,21 @@
+id,first_name,last_name,department,role,salary,start_date,location
+1,Danielle,Johnson,Sales,Sales Rep,90000,2020-05-16,London
+2,Joshua,Walker,Engineering,DevOps Engineer,65000,2022-10-17,New York
+3,Jill,Rhodes,Finance,Accountant,55000,2019-03-03,New York
+4,Patricia,Miller,Engineering,Software Engineer,130000,2022-05-17,New York
+5,Robert,Johnson,Finance,Financial Analyst,135000,2021-05-09,London
+6,Jeffery,Wagner,Marketing,Content Writer,90000,2023-07-16,New York
+7,Anthony,Gonzalez,Engineering,DevOps Engineer,115000,2020-11-27,Berlin
+8,Debra,Gardner,Engineering,Software Engineer,100000,2019-07-29,New York
+9,Jeffrey,Lawrence,Marketing,Marketing Analyst,105000,2023-10-02,Berlin
+10,Lisa,Smith,Finance,Accountant,55000,2023-02-03,Remote
+11,Linda,Wolfe,Finance,Financial Analyst,110000,2019-06-11,Berlin
+12,Matthew,Moore,Finance,Accountant,140000,2020-01-29,New York
+13,Susan,Rogers,Sales,Account Executive,85000,2023-05-03,Berlin
+14,Christopher,Davis,Sales,Sales Rep,65000,2021-02-17,Berlin
+15,Melanie,Munoz,Marketing,Content Writer,105000,2019-11-30,Berlin
+16,Lindsay,Blair,HR,HR Specialist,90000,2022-12-08,New York
+17,Amanda,Dudley,Finance,Finance Manager,75000,2021-12-29,London
+18,Nicholas,Arnold,Engineering,Engineering Manager,110000,2020-07-06,London
+19,Maria,Montgomery,HR,HR Specialist,85000,2023-08-11,New York
+20,Michelle,Ray,HR,HR Manager,90000,2019-05-16,London

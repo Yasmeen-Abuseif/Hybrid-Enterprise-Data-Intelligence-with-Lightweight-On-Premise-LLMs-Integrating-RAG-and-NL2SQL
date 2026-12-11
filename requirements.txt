@@ -1,0 +1,22 @@
+# ---- Core (required to run the app + evaluation) ----
+fastapi>=0.110
+uvicorn[standard]>=0.29
+streamlit>=1.33
+pydantic>=2.6
+python-multipart>=0.0.9      # FastAPI file uploads
+requests>=2.31
+numpy>=1.26
+pandas>=2.2
+openpyxl>=3.1               # read .xlsx
+matplotlib>=3.7            # figures with error bars (evaluation/plots.py)
+pytest>=8.0
+
+# ---- Optional (better quality / real backends) ----
+# The code falls back gracefully if these are absent (see the module docstrings).
+lancedb>=0.6                # production vector store (else NumPy fallback)
+sentence-transformers>=2.7  # cross-encoder reranker (else keep retrieval order)
+docling>=1.0               # rich PDF parsing (else pypdf, else plain text)
+pypdf>=4.0                 # lightweight PDF fallback
+scipy>=1.12                # Wilcoxon signed-rank test (bootstrap works without it)
+psutil>=5.9                # CPU / RAM sampling for resource_monitor
+nvidia-ml-py>=12.535       # GPU / VRAM / power (imported as pynvml)
