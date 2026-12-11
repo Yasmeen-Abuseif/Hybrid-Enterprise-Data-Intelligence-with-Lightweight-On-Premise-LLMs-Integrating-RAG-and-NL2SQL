@@ -1,6 +1,0 @@
-IT Security Policy
-
-Passwords must be at least 12 characters long and changed every 90 days.
-All employees must use multi-factor authentication (MFA) on all company systems.
-Company laptops must have full-disk encryption enabled and be locked when unattended.
-Phishing emails must be reported to the Security Operations Center within 4 hours.

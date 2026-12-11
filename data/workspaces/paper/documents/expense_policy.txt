@@ -1,6 +1,0 @@
-Expense Reimbursement Policy
-
-Valid expense claims are reimbursed within 30 days of a valid claim submission.
-Meals and entertainment are reimbursable up to $50 per person per day.
-Receipts are required for any individual expense above $25.
-Business travel must be pre-approved by the employee's direct manager.
